@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=32&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hamza+%F0%9F%91%8B;Data+Science+Student;Machine+Learning+Enthusiast;Building+Intelligent+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=32&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hamza+%F0%9F%91%8B;Data+Science+Student;Machine+Learning;Data+Analytics;Building+Intelligent+Systems" alt="Typing SVG" />
 
 <br/>
 
@@ -22,6 +22,7 @@ My Final Year Project, **"An Intelligent E-Commerce Framework for Customer Reten
 
 ## 🚀 What I'm Building
 
+
 | Project | Description | Status |
 |---|---|---|
 | 🎓 **FYP — E-Commerce Retention Framework** | Ensemble ML + ANN system with a BI dashboard, GUI preprocessing tool, and LLM-explained loyalty scoring | 🟡 In Progress |
@@ -34,8 +35,11 @@ My Final Year Project, **"An Intelligent E-Commerce Framework for Customer Reten
 ## 🌱 Currently Sharpening
 
 <div align="left">
+  
 <img src="https://img.shields.io/badge/-Advanced%20Ensembles%20(XGBoost%2C%20LightGBM%2C%20Stacking)-1a1a2e?style=flat-square&labelColor=6C63FF" /><br/>
+  
 <img src="https://img.shields.io/badge/-Deep%20Learning%20for%20Tabular%20%26%20Behavioral%20Data-1a1a2e?style=flat-square&labelColor=6C63FF" /><br/>
+
 <img src="https://img.shields.io/badge/-MLOps%20Fundamentals%20%26%20Model%20Deployment-1a1a2e?style=flat-square&labelColor=6C63FF" />
 </div>
 
@@ -100,10 +104,12 @@ My Final Year Project, **"An Intelligent E-Commerce Framework for Customer Reten
 
 </div>
 
-<br/>
-<p align="center">
-<img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</p>
+
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 <p align="center">
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote"/>
