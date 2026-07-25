@@ -91,8 +91,8 @@ My Final Year Project, **"An Intelligent E-Commerce Framework for Customer Reten
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=DataWithHamza&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DataWithHamza&layout=compact&theme=tokyonight&hide_border=true" width="41%" />
+<img src="https://github-readme-stats-gamma-five-79.vercel.app/api?username=DataWithHamza&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
+<img src="https://github-readme-stats-gamma-five-79.vercel.app/api/top-langs/?username=DataWithHamza&layout=compact&theme=tokyonight&hide_border=true" width="41%" />
 
 <br/>
 
@@ -100,7 +100,7 @@ My Final Year Project, **"An Intelligent E-Commerce Framework for Customer Reten
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=DataWithHamza&theme=tokyonight&no-frame=true&margin-w=8&row=1" />
+<img src="https://github-trophies.vercel.app/?username=DataWithHamza&theme=tokyonight&no-frame=true&margin-w=8&row=1" />
 
 </div>
 
