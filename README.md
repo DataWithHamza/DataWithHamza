@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=32&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Hamza+%F0%9F%91%8B;Data+Science+Student;Machine+Learning;Data+Analytics;Building+Intelligent+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=440&lines=Hi%2C+I'm+Hamza+%F0%9F%91%8B;Data+Science+Student;Machine+Learning;Data+Analytics;Building+Intelligent+Systems" alt="Typing SVG" width="90%" />
 
 <br/>
 
@@ -14,7 +14,7 @@
 
 ## 📌 About Me
 
-I'm a 6th-semester Data Science student at **Emerson University**, currently working as an **ML Intern**. I build practical, end-to-end machine learning systems — from data preprocessing to deployment — with a focus on predictive modeling and behavioral analytics.
+I'm a 7th-semester Data Science student at **Emerson University**, currently working as an **ML Intern**. I build practical, end-to-end machine learning systems — from data preprocessing to deployment — with a focus on predictive modeling and behavioral analytics.
 
 My Final Year Project, **"An Intelligent E-Commerce Framework for Customer Retention and Loyalty Optimization using Ensemble Learning and Neural Networks,"** combines gradient-boosted ensembles with deep learning to solve real-world retention problems on the OLIST e-commerce dataset.
 
@@ -23,12 +23,36 @@ My Final Year Project, **"An Intelligent E-Commerce Framework for Customer Reten
 ## 🚀 What I'm Building
 
 
-| Project | Description | Status |
-|---|---|---|
-| 🎓 **FYP — E-Commerce Retention Framework** | Ensemble ML + ANN system with a BI dashboard, GUI preprocessing tool, and LLM-explained loyalty scoring | 🟡 In Progress |
-| 🕸️ **[Automated Web Scraping Pipeline](https://github.com/DataWithHamza/Automated-Web-Scraping-Pipeline)** | Modular ETL pipeline scraping ~1000 records, with cleaning, deduplication, CSV/SQLite storage, retries & logging | ✅ Complete |
-  | 📊 **[Customer Churn Analytics](https://github.com/DataWithHamza/Customer-Churn-Analysis-Telecom)** | End-to-end churn pipeline using SQLite, pandas & scikit-learn | ✅ Complete |
-| 🖼️ **[Ai Image Classification](https://github.com/DataWithHamza/Real-vs-AI-Generated-Image-Detector)** | AI-generated image detection | ✅ Complete |
+<details open>
+<summary>🎓 <b>FYP — E-Commerce Retention Framework</b> · 🟡 In Progress</summary>
+<br/>
+Ensemble ML + ANN system with a BI dashboard, GUI preprocessing tool, and LLM-explained loyalty scoring — dataset upload, column mapping (9 OLIST tables), and relationship modeling in progress.
+</details>
+
+
+<details>
+<summary>🤖 <b><a href="https://github.com/DataWithHamza/Data-Analyst-RAG-Assistant">Analyst H — Data Analyst RAG Assistant</a></b> · ✅ Complete</summary>
+<br/>
+Conversational analytics assistant with a hybrid router: DuckDB Text-to-SQL for structured data, ChromaDB RAG for documents, Groq/Gemini LLMs, Plotly visuals, and PDF report export.
+</details>
+
+<details>
+<summary>🕸️ <b><a href="https://github.com/DataWithHamza/Automated-Web-Scraping-Pipeline">Automated Web Scraping Pipeline</a></b> · ✅ Complete</summary>
+<br/>
+Modular ETL pipeline scraping ~1000 records, with cleaning, deduplication, CSV/SQLite storage, retries & logging.
+</details>
+
+<details>
+<summary>📊 <b><a href="https://github.com/DataWithHamza/Customer-Churn-Analysis-Telecom">Customer Churn Analytics</a></b> · ✅ Complete</summary>
+<br/>
+End-to-end churn pipeline using SQLite, pandas & scikit-learn.
+</details>
+
+<details>
+<summary>🖼️ <b><a href="https://github.com/DataWithHamza/Real-vs-AI-Generated-Image-Detector">AI Image Classification</a></b> · ✅ Complete</summary>
+<br/>
+AI-generated image detection.
+</details>
 
 <br/>
 
@@ -100,7 +124,7 @@ My Final Year Project, **"An Intelligent E-Commerce Framework for Customer Reten
 
 <br/><br/>
 
-<img src="https://github-trophies.vercel.app/?username=DataWithHamza&theme=tokyonight&no-frame=true&margin-w=8&row=1" />
+<img src="https://github-trophies.vercel.app/?username=DataWithHamza&theme=tokyonight&no-frame=true&margin-w=8&row=1" width="90%" />
 
 </div>
 
@@ -108,11 +132,11 @@ My Final Year Project, **"An Intelligent E-Commerce Framework for Customer Reten
 <!-- Snake Game Repo View -->
 
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" width="90%" />
 </div>
 
 <p align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" width="90%"/>
 </p>
 
 ## 🤝 Let's Connect
