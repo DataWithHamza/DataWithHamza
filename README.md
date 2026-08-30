@@ -23,36 +23,28 @@ My Final Year Project, **"An Intelligent E-Commerce Framework for Customer Reten
 ## 🚀 What I'm Building
 
 
-<details open>
-<summary>🎓 <b>FYP — E-Commerce Retention Framework</b> · 🟡 In Progress</summary>
-<br/>
-Ensemble ML + ANN system with a BI dashboard, GUI preprocessing tool, and LLM-explained loyalty scoring — dataset upload, column mapping (9 OLIST tables), and relationship modeling in progress.
-</details>
+**🎓 FYP — E-Commerce Retention Framework** · 🟡 In Progress
+<br/>Ensemble ML + ANN system with a BI dashboard, GUI preprocessing tool, and LLM-explained loyalty scoring — dataset upload, column mapping (9 OLIST tables), and relationship modeling in progress.
 
-
-<details>
-<summary>🤖 <b><a href="https://github.com/DataWithHamza/Data-Analyst-RAG-Assistant">Analyst H — Data Analyst RAG Assistant</a></b> · ✅ Complete</summary>
 <br/>
-Conversational analytics assistant with a hybrid router: DuckDB Text-to-SQL for structured data, ChromaDB RAG for documents, Groq/Gemini LLMs, Plotly visuals, and PDF report export.
-</details>
 
-<details>
-<summary>🕸️ <b><a href="https://github.com/DataWithHamza/Automated-Web-Scraping-Pipeline">Automated Web Scraping Pipeline</a></b> · ✅ Complete</summary>
-<br/>
-Modular ETL pipeline scraping ~1000 records, with cleaning, deduplication, CSV/SQLite storage, retries & logging.
-</details>
+**🤖 [Analyst H — Data Analyst RAG Assistant](https://github.com/DataWithHamza/Data-Analyst-RAG-Assistant)** · ✅ Complete
+<br/>Conversational analytics assistant with a hybrid router: DuckDB Text-to-SQL for structured data, ChromaDB RAG for documents, Groq/Gemini LLMs, Plotly visuals, and PDF report export.
 
-<details>
-<summary>📊 <b><a href="https://github.com/DataWithHamza/Customer-Churn-Analysis-Telecom">Customer Churn Analytics</a></b> · ✅ Complete</summary>
 <br/>
-End-to-end churn pipeline using SQLite, pandas & scikit-learn.
-</details>
 
-<details>
-<summary>🖼️ <b><a href="https://github.com/DataWithHamza/Real-vs-AI-Generated-Image-Detector">AI Image Classification</a></b> · ✅ Complete</summary>
+**🕸️ [Automated Web Scraping Pipeline](https://github.com/DataWithHamza/Automated-Web-Scraping-Pipeline)** · ✅ Complete
+<br/>Modular ETL pipeline scraping ~1000 records, with cleaning, deduplication, CSV/SQLite storage, retries & logging.
+
 <br/>
-AI-generated image detection.
-</details>
+
+**📊 [Customer Churn Analytics](https://github.com/DataWithHamza/Customer-Churn-Analysis-Telecom)** · ✅ Complete
+<br/>End-to-end churn pipeline using SQLite, pandas & scikit-learn.
+
+<br/>
+
+**🖼️ [AI Image Classification](https://github.com/DataWithHamza/Real-vs-AI-Generated-Image-Detector)** · ✅ Complete
+<br/>AI-generated image detection.
 
 <br/>
 
