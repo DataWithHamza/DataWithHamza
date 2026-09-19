@@ -112,7 +112,7 @@ My Final Year Project, **"An Intelligent E-Commerce Framework for Customer Reten
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=DataWithHamza&theme=tokyonight&hide_border=true" width="49%" />
+<img src="https://github-readme-streak-statss-one.vercel.app/?user=DataWithHamza&theme=tokyonight&hide_border=true" width="49%" />
 
 <br/><br/>
 
